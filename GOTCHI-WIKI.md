@@ -29,25 +29,25 @@ Characteristics values **are not** modified by **time parameter [t]**
 
 ### List of characteristics
 
-[Strength]
-[Agility]
-[Intelligence]
-[Endurance]
+* [Strength]
+* [Agility]
+* [Intelligence]
+* [Endurance]
 
 ### List of statuses
 
-[Hunger]
-[Joy]
-[Hygiene]
-[Energy]
+* [Hunger]
+* [Joy]
+* [Hygiene]
+* [Energy]
 
 ### List of Perks (unfinished and can be supplied near future)
 
-[Bulky] - add +1 to [Strength] and [Endurance]
-[Hound] - add +2 to [Endurance] +1 to [Agility]
-[Smartpants] - +2 to [Intelligence]
-[Ill] - -2 to all Characteristics
-[Swift Legs] - +2 to [Agility]
+* [Bulky] - add +1 to [Strength] and [Endurance]
+* [Hound] - add +2 to [Endurance] +1 to [Agility]
+* [Smartpants] - +2 to [Intelligence]
+* [Ill] - -2 to all Characteristics
+* [Swift Legs] - +2 to [Agility]
 
 
 Activities
